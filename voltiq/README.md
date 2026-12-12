@@ -4,7 +4,7 @@ Site e-commerce de démonstration pour ordinateurs et accessoires, réalisé en 
 
 ## Lancer
 
-Sur Windows, double-cliquer **`Lancer VOLTIQ.bat`** (Node.js doit être installé). Le script démarre un serveur statique local puis ouvre `http://127.0.0.1:4173`; fermer sa fenêtre pour arrêter le serveur. Cette méthode active toutes les interactions ES modules (panier, filtres, menu et thème). Le thème possède aussi un secours si `index.html` est ouvert directement, mais les autres modules ES nécessitent le serveur local.
+Depuis ce dossier, lancer **`node serve.mjs`** (Node.js 18+ requis), puis ouvrir `http://127.0.0.1:4173`; `Ctrl+C` arrête le serveur. L’extension Live Server de VS Code fonctionne aussi. Cette méthode active toutes les interactions ES modules (panier, filtres, menu et thème). Le thème possède aussi un secours si `index.html` est ouvert directement, mais les autres modules ES nécessitent le serveur local.
 
 ## Pages
 
@@ -16,12 +16,12 @@ Sur Windows, double-cliquer **`Lancer VOLTIQ.bat`** (Node.js doit être install�
 - `contact.html` — formulaire de démonstration sans envoi
 - `mentions.html` — informations et limites du prototype
 
-Panier stocké localement, thème clair/sombre, menu mobile/tablette, annonce de confirmation. Les liens de navigation passent en ligne sur desktop; le panneau mobile s’ouvre au clic et se ferme avec Échap, un clic extérieur ou l’activation d’un lien. Aucun paiement, commande, transmission de formulaire ou stock réel n’existe. Tous prix, marques, caractéristiques, évaluations et conditions affichés sont fictifs. Les photos catalogue sont responsives et optimisées. La photo du clavier fournie pour le projet est recadrée et stockée en WebP/JPEG local avec `srcset`; les autres produits utilisent des images Unsplash redimensionnées par leur CDN et nécessitent une connexion Internet. Les SVG originaux restent disponibles dans `assets/images` comme ressources locales de secours/documentation.
+Panier stocké localement, thème clair/sombre, menu mobile/tablette, annonce de confirmation. Les liens de navigation passent en ligne sur desktop; le panneau mobile s’ouvre au clic et se ferme avec Échap, un clic extérieur ou l’activation d’un lien. Aucun paiement, commande, transmission de formulaire ou stock réel n’existe. Les prix, caractéristiques, évaluations et conditions affichés sont fictifs; les noms de marques réelles ne servent que d’exemples de catalogue, sans lien avec ces marques. Les photos catalogue sont responsives et optimisées. La photo du clavier fournie pour le projet est recadrée et stockée en WebP/JPEG local avec `srcset`; les autres produits utilisent des images Unsplash redimensionnées par leur CDN et nécessitent une connexion Internet. Les SVG originaux restent disponibles dans `assets/images` comme ressources locales de secours/documentation.
 
 ## Arborescence
 
 ```text
-voltix/
+voltiq/
 ├── index.html, produits.html, produit*.html
 ├── a-propos.html, contact.html, mentions.html
 ├── css/main.css, reset.css, tokens.css, base.css, layout.css
@@ -29,11 +29,9 @@ voltix/
 │   └── utilities.css
 ├── js/app.js, js/fallback.js · data/produits.json · serve.mjs
 ├── assets/images/*.svg · assets/voltiq.svg
-└── docs/*.md
+└── README.md
 ```
 
-Lire le cahier des charges et les rapports dans `docs/`. Le CSS suit le découpage illustré : `main.css` déclare les couches et importe chaque partie dans son layer dédié. Les captures et audits W3C/Axe restent à effectuer. Le travail est individuel; ne simulez pas les membres du groupe ou un historique de commits partagé. Demandez à l’enseignant de valider la modalité solo, puis initialisez et publiez le dépôt sous votre propre identité.
+Le cahier des charges et les rapports (`.docx`) sont à la racine du dépôt, avec le README de présentation. Le CSS suit le découpage illustré : `main.css` déclare les couches et importe chaque partie dans son layer dédié. Les captures et audits W3C/Axe restent à effectuer. Projet réalisé en binôme par Mahdi Elleuch et Mohamed Trigui.
 
-Les versions Word mises en page sont les fichiers `*-style-photo.docx` dans `docs/`.
-
-Photo du clavier : image fournie par l’utilisateur, recadrée et optimisée en WebP et JPEG, avec variantes responsives dans `assets/images`. Les autres photos utilisent des URL Unsplash avec `srcset` et des variantes AVIF/JPEG. Les images hors écran sont chargées avec `loading="lazy"`; les dimensions sont indiquées pour limiter les déplacements de mise en page. Le fichier `assets/icons.svg` regroupe les icônes SVG locales de l’interface. La feuille de tokens définit une seule famille de police, avec une police générique de secours. Crédits photo : [Mahavir Shah](https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-gtZxq2Rpa_Y), [C D-X](https://unsplash.com/photos/black-level-wireless-headphones-on-yellow-surface-PvIz8BmuwDw), [Oscar Ivan Esquivel Arteaga](https://unsplash.com/fr/photos/photo-en-gros-plan-dune-souris-sans-fil-grise-et-noire-ZtxED1cpB1E). Les images sont présentées comme illustrations génériques des catégories de produits fictifs.
+Photo du clavier : image fournie par l’utilisateur, recadrée et optimisée en WebP et JPEG, avec variantes responsives dans `assets/images`. Les autres photos utilisent des URL Unsplash avec `srcset` et des variantes AVIF/JPEG. Les images hors écran sont chargées avec `loading="lazy"`; les dimensions sont indiquées pour limiter les déplacements de mise en page. Les icônes de l’en-tête (menu, thème, panier) sont en SVG inline; `assets/icons.svg` regroupe celles des catégories. La feuille de tokens définit une seule famille de police, avec une police générique de secours. Crédits photo : [Mahavir Shah](https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-gtZxq2Rpa_Y), [C D-X](https://unsplash.com/photos/black-level-wireless-headphones-on-yellow-surface-PvIz8BmuwDw), [Oscar Ivan Esquivel Arteaga](https://unsplash.com/fr/photos/photo-en-gros-plan-dune-souris-sans-fil-grise-et-noire-ZtxED1cpB1E). Les images sont présentées comme illustrations génériques des catégories de produits fictifs.
