@@ -259,10 +259,10 @@ if (themeButton) {
       isLight ? 'Activer le thème sombre' : 'Activer le thème clair',
     );
     themeButton.setAttribute('aria-pressed', String(isLight));
-    themeButton.querySelector('use')?.setAttribute(
-      'href',
-      `assets/icons.svg#icon-${isLight ? 'moon' : 'sun'}`,
-    );
+    const icon = themeButton.querySelector('svg');
+    icon.innerHTML = isLight
+      ? '<path d="M20.2 15.3A8.5 8.5 0 0 1 8.7 3.8 8.5 8.5 0 1 0 20.2 15.3Z" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+      : '<circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" fill="none" stroke="currentColor" stroke-width="1.8"/>;'
   }
 
   updateThemeButton();
@@ -282,10 +282,10 @@ if (menuButton && navigation) {
     menuButton.querySelector('.sr-only').textContent =
       isOpen ? 'Fermer le menu' : 'Ouvrir le menu';
     menuButton.classList.toggle('is-open', isOpen);
-    menuButton.querySelector('use')?.setAttribute(
-      'href',
-      `assets/icons.svg#icon-${isOpen ? 'close' : 'menu'}`,
-    );
+    const icon = menuButton.querySelector('svg');
+      icon.innerHTML = isOpen
+        ? '<path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'
+        : '<path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>';
     navigation.classList.toggle('is-open', isOpen);
 
     if (restoreFocus) menuButton.focus();
