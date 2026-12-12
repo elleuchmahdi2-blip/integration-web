@@ -52,11 +52,6 @@ Réalisé ensemble par **Mahdi Elleuch** et **Mohamed Trigui**
 > ⚠️ **Démonstration.** Aucun paiement, aucune commande, aucun envoi de formulaire, aucun stock réel. Prix, notes et conditions sont fictifs.
 
 ---
-
-## 📸 Captures d'écran
-
-> 📷 Captures à venir : déposer les PNG dans `docs/screenshots/` puis retirer le commentaire ci-dessous.
-
 <!--
 <div align="center">
 
