@@ -1,0 +1,80 @@
+[
+  {
+    "id": "pro16",
+    "name": "Voltiq Pro 16",
+    "price": 1899,
+    "category": "ORDINATEUR PORTABLE · VOLTIQ",
+    "description": "La puissance d’une station de travail. La liberté d’un portable, pour créer, jouer et travailler sans ralentir.",
+    "summary": "Un ordinateur portable haut de gamme conçu pour les projets exigeants, la création 3D et le jeu vidéo.",
+    "image": "photo-1684127987312-43455fd95925",
+    "imageAlt": "Ordinateur portable ouvert posé sur un bureau",
+    "badge": "BEST-SELLER",
+    "rating": "4,9 · 128 avis",
+    "specs": [["Processeur", "Intel Core Ultra 9"], ["Carte graphique", "NVIDIA RTX 5070 8 Go"], ["Écran", "16 pouces OLED QHD+ · 240 Hz"], ["Mémoire / stockage", "32 Go DDR5 · 1 To SSD"]]
+  },
+  {
+    "id": "keyboard",
+    "name": "Keychron K8 Max",
+    "price": 149,
+    "category": "CLAVIER MÉCANIQUE · KEYCHRON",
+    "description": "Un clavier mécanique compact et personnalisable, prêt pour une connexion filaire ou sans fil.",
+    "summary": "Une frappe mécanique personnalisable avec rétroéclairage RGB et échange des switches à chaud.",
+    "image": "assets/images/keyboard-531.webp",
+    "imageAlt": "Clavier mécanique compact gris avec une touche orange, vu en perspective",
+    "badge": "NOUVEAU",
+    "rating": "4,8 · 86 avis",
+    "specs": [["Type", "Clavier mécanique compact"], ["Connexion", "Sans fil et USB-C"], ["Personnalisation", "Switches hot-swap"], ["Éclairage", "RGB personnalisable"]]
+  },
+  {
+    "id": "headphones",
+    "name": "Sony WH-1000XM6",
+    "price": 399,
+    "category": "CASQUE AUDIO · SONY",
+    "description": "Isolez-vous du bruit et profitez d’un son précis pour écouter, travailler ou voyager.",
+    "summary": "Un casque sans fil à réduction de bruit conçu pour rester confortable lors des longues écoutes.",
+    "image": "photo-1505751171710-1f6d0ace5a85",
+    "imageAlt": "Casque audio sans fil présenté en gros plan",
+    "badge": "",
+    "rating": "4,9 · 214 avis",
+    "specs": [["Réduction de bruit", "Active adaptative"], ["Autonomie", "Jusqu’à 30 heures"], ["Connexion", "Bluetooth multipoint"], ["Usage", "Audio et appels"]]
+  },
+  {
+    "id": "mouse",
+    "name": "Logitech G Pro X",
+    "price": 89,
+    "category": "SOURIS GAMING · LOGITECH",
+    "description": "Une souris sans fil légère et précise, pensée pour les longues sessions de jeu.",
+    "summary": "Un format léger, une grande précision et une connexion sans fil pour un contrôle réactif.",
+    "image": "photo-1527864550417-7fd91fc51a46",
+    "imageAlt": "Souris d’ordinateur sans fil noire",
+    "badge": "",
+    "rating": "4,7 · 92 avis",
+    "specs": [["Connexion", "Sans fil LIGHTSPEED"], ["Capteur", "Jusqu’à 25 000 DPI"], ["Poids", "63 g"], ["Format", "Pour droitiers et gauchers"]]
+  },
+  {
+    "id": "desktop",
+    "name": "Voltiq Pulse",
+    "price": 1299,
+    "category": "PC GAMING · VOLTIQ",
+    "description": "Une tour prête à jouer, avec une configuration équilibrée pour le gaming et la création.",
+    "summary": "Une station de bureau évolutive pour jouer en haute définition et gérer des tâches créatives.",
+    "image": "photo-1587831990711-23ca6441447b",
+    "imageAlt": "Tour d’ordinateur de bureau avec éclairage intérieur",
+    "badge": "CONFIGURATION GAMING",
+    "rating": "4,8 · 74 avis",
+    "specs": [["Processeur", "AMD Ryzen 7"], ["Carte graphique", "NVIDIA RTX 5070"], ["Mémoire", "32 Go DDR5"], ["Stockage", "1 To SSD NVMe"]]
+  },
+  {
+    "id": "monitor",
+    "name": "AOC Agon 27G4",
+    "price": 219,
+    "category": "ÉCRAN GAMING · AOC",
+    "description": "Un grand écran fluide pour profiter pleinement de vos jeux, de vos vidéos et de votre espace de travail.",
+    "summary": "Une dalle de 27 pouces à fréquence élevée, adaptée aux jeux rapides comme au multitâche.",
+    "image": "photo-1527443224154-c4a3942d3acf",
+    "imageAlt": "Écran d’ordinateur posé sur un bureau",
+    "badge": "",
+    "rating": "4,6 · 58 avis",
+    "specs": [["Taille", "27 pouces"], ["Résolution", "QHD"], ["Fréquence", "180 Hz"], ["Connectique", "HDMI et DisplayPort"]]
+  }
+]

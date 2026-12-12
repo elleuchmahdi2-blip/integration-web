@@ -1,0 +1,14 @@
+/* Point d’entrée : l’ordre des couches est la source de vérité. */
+@layer reset, tokens, base, layout, components, utilities;
+@import url("./reset.css") layer(reset);
+@import url("./tokens.css") layer(tokens);
+@import url("./base.css") layer(base);
+@import url("./layout.css") layer(layout);
+@import url("./components/navigation.css") layer(components);
+@import url("./components/bouton.css") layer(components);
+@import url("./components/carte-produit.css") layer(components);
+@import url("./components/filtres.css") layer(components);
+@import url("./components/panier.css") layer(components);
+@import url("./components/formulaire.css") layer(components);
+@import url("./components/pied-de-page.css") layer(components);
+@import url("./utilities.css") layer(utilities);

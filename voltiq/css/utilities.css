@@ -1,0 +1,33 @@
+/* Petites classes transversales : lien d’évitement, texte masqué et mouvement réduit. */
+.skip {
+  position:fixed;
+  z-index:10;
+  top:.5rem;
+  left:.5rem;
+  transform:translateY(-150%);
+  padding:.7rem;
+  background:var(--color-accent);
+  color:#111
+}
+.skip:focus {
+  transform:none
+}
+.sr-only {
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  clip-path:inset(50%);
+  white-space:nowrap
+}
+[hidden] {
+  display:none!important
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+    animation-duration:.01ms!important
+  }
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="La vision de VOLTIQ, boutique tech indépendante fictive.">
+    <title>À propos — VOLTIQ</title>
+    <link rel="icon" href="assets/voltiq.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/main.css">
+    <script defer src="js/fallback.js"></script><script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <!-- En-tête commun : identité, navigation, panier et préférences d’affichage. -->
+    <header class="header">
+      <a class="logo" href="index.html"><span class="logo__icon">V</span>VOLTIQ<span class="logo__dot">.</span></a><div class="header__actions">
+        <button type="button" class="menu" aria-expanded="false" aria-controls="nav"><span class="sr-only">Ouvrir le menu</span><svg class="icon menu__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-menu"></use></svg></button><button type="button" class="theme" aria-label="Activer le thème clair" aria-pressed="false"><svg class="icon theme__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-sun"></use></svg></button>
+      </div>
+      <nav id="nav" class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="produits.html">Produits</a><a aria-current="page" href="a-propos.html">À propos</a><a href="contact.html">Contact</a><button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg class="icon cart-button__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-cart"></use></svg>Panier <span class="cart-count" aria-live="polite">0</span></button>
+      </nav>
+    </header>
+    <main id="main" class="wrap page prose">
+      <p class="kicker">
+        NOTRE PHILOSOPHIE
+      </p>
+      <h1>
+        La tech, sans <span>compromis.</span>
+      </h1>
+      <p class="lede">
+        VOLTIQ imagine une boutique où la performance ne sacrifie ni la clarté, ni le conseil, ni le plaisir de choisir.
+      </p>
+      <h2>
+        Moins de bruit. De meilleurs choix.
+      </h2>
+      <p>
+        Notre catalogue fictif se concentre sur une sélection de machines et accessoires adaptés aux usages réels : créer, jouer, apprendre et travailler. Chaque fiche expose clairement les caractéristiques importantes.
+      </p>
+      <div class="values">
+        <article>
+          <b>01 / SÉLECTION</b>
+          <h3>
+            Du matériel choisi
+          </h3>
+          <p>
+            Une gamme resserrée pour comparer sans se perdre.
+          </p>
+        </article>
+        <article>
+          <b>02 / CONSEIL</b>
+          <h3>
+            Des réponses humaines
+          </h3>
+          <p>
+            Un accompagnement simple, sans jargon inutile.
+          </p>
+        </article>
+        <article>
+          <b>03 / TRANSPARENCE</b>
+          <h3>
+            Tout est clair
+          </h3>
+          <p>
+            Prix, caractéristiques et conditions visibles.
+          </p>
+        </article>
+      </div>
+      <p>
+        <strong>Note :</strong> VOLTIQ est une boutique de démonstration. Produits, prix, avis et garanties sont fictifs; aucune vente ou livraison réelle n’est proposée.
+      </p>
+    </main>
+    <!-- Pied de page avec les informations et liens secondaires. -->
+    <footer class="footer">
+      <div class="wrap footer__bottom">
+        <span>© 2026 VOLTIQ — Boutique de démonstration</span><a href="mentions.html">Mentions légales</a>
+      </div>
+    </footer>
+    <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title" aria-describedby="cart-note" tabindex="-1">
+      <div class="cart-dialog__head">
+        <h2 id="cart-title">
+          Votre panier
+        </h2>
+        <button class="close-cart" type="button" aria-label="Fermer le panier">×</button>
+      </div>
+      <div class="cart-items">
+      </div>
+      <p class="cart-empty">
+        Votre panier est encore vide.
+      </p>
+      <div class="cart-total">
+        <span>Total</span><strong>0 €</strong>
+      </div>
+      <button class="btn checkout" type="button" disabled>Continuer vers le paiement</button>
+      <p class="cart-note" id="cart-note">
+        Démonstration : aucun paiement réel n’est possible.
+      </p>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite">
+    </div>
+  </body>
+</html>
+
+
+

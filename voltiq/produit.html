@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Découvrez la fiche détaillée de nos produits VOLTIQ.">
+    <title>Voltiq Pro 16 — VOLTIQ</title>
+    <link rel="icon" href="assets/voltiq.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/main.css">
+    <script defer src="js/fallback.js"></script><script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Aller au contenu</a>
+    <!-- En-tête commun : identité, navigation, panier et préférences d’affichage. -->
+    <header class="header">
+      <a class="logo" href="index.html"><span class="logo__icon">V</span>VOLTIQ<span class="logo__dot">.</span></a><div class="header__actions">
+        <button type="button" class="menu" aria-expanded="false" aria-controls="nav"><span class="sr-only">Ouvrir le menu</span><svg class="icon menu__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-menu"></use></svg></button><button type="button" class="theme" aria-label="Activer le thème clair" aria-pressed="false"><svg class="icon theme__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-sun"></use></svg></button>
+      </div>
+      <nav id="nav" class="nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a aria-current="page" href="produits.html">Produits</a><a href="a-propos.html">À propos</a><a href="contact.html">Contact</a><button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg class="icon cart-button__icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#icon-cart"></use></svg>Panier <span class="cart-count" aria-live="polite">0</span></button>
+      </nav>
+    </header>
+    <main id="main" class="wrap product-detail">
+      <a href="produits.html" class="back-link">← Retour à la boutique</a>
+      <div class="detail-grid" data-product-detail data-product-id="pro16">
+        <div class="detail-visual">
+          <span class="badge" data-detail-badge>BEST-SELLER</span>
+          <picture>
+              <source data-detail-avif type="image/avif" srcset="https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=480&q=78&fm=avif 480w, https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=800&q=78&fm=avif 800w, https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=1200&q=78&fm=avif 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 42vw, 28vw">
+              <img data-detail-image src="https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=800&q=78&fm=jpg" srcset="https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=480&q=78&fm=jpg 480w, https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=800&q=78&fm=jpg 800w, https://images.unsplash.com/photo-1684127987312-43455fd95925?fit=crop&w=1200&q=78&fm=jpg 1200w" sizes="(max-width: 600px) 88vw, (max-width: 1000px) 42vw, 28vw" alt="Ordinateur portable ouvert posé sur un bureau" width="600" height="420" fetchpriority="high" decoding="async">
+            </picture>
+        </div>
+        <section class="detail-info">
+          <p class="kicker" data-detail-category>
+            ORDINATEUR PORTABLE · VOLTIQ
+          </p>
+          <h1 data-detail-name>
+            Pro 16
+          </h1>
+          <p class="rating">
+            ★★★★★ <span data-detail-rating>4,9 · 128 avis</span>
+          </p>
+          <p class="detail-lede" data-detail-description>
+            La puissance d’une station de travail. La liberté d’un portable.
+          </p>
+          <ul class="specs" data-detail-specs>
+            <li>
+              <span>Processeur</span><b>Intel Core Ultra 9</b>
+            </li>
+            <li>
+              <span>Carte graphique</span><b>NVIDIA RTX 5070 8 Go</b>
+            </li>
+            <li>
+              <span>Écran</span><b>16” OLED QHD+ · 240 Hz</b>
+            </li>
+            <li>
+              <span>Mémoire / stockage</span><b>32 Go DDR5 · 1 To SSD</b>
+            </li>
+          </ul>
+          <div class="purchase">
+            <strong data-detail-price>1 899 €</strong><span>En stock · Expédié sous 24 h</span><button type="button" class="btn add-cart" data-id="pro16">Ajouter au panier <span aria-hidden="true">＋</span></button>
+          </div>
+          <p class="fine">
+            Livraison offerte · Retours gratuits sous 30 jours · Garantie 2 ans
+          </p>
+        </section>
+      </div>
+      <section class="section">
+        <h2>
+          Taillé pour <span>vos projets.</span>
+        </h2>
+        <p class="lede" data-detail-summary>
+          Montage vidéo, développement, création 3D ou gaming : le Pro 16 vous suit sans ralentir.
+        </p>
+      </section>
+    </main>
+    <!-- Pied de page avec les informations et liens secondaires. -->
+    <footer class="footer">
+      <div class="wrap footer__bottom">
+        <span>© 2026 VOLTIQ — Boutique de démonstration</span><a href="mentions.html">Mentions légales</a>
+      </div>
+    </footer>
+    <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title" aria-describedby="cart-note" tabindex="-1">
+      <div class="cart-dialog__head">
+        <h2 id="cart-title">
+          Votre panier
+        </h2>
+        <button class="close-cart" type="button" aria-label="Fermer le panier">×</button>
+      </div>
+      <div class="cart-items">
+      </div>
+      <p class="cart-empty">
+        Votre panier est encore vide.
+      </p>
+      <div class="cart-total">
+        <span>Total</span><strong>0 €</strong>
+      </div>
+      <button class="btn checkout" type="button" disabled>Continuer vers le paiement</button>
+      <p class="cart-note" id="cart-note">
+        Démonstration : aucun paiement réel n’est possible.
+      </p>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite">
+    </div>
+  </body>
+</html>
+
+
+
+
+

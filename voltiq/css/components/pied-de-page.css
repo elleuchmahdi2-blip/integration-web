@@ -1,0 +1,30 @@
+/* Avantages de la boutique et liens de pied de page. */
+.trust>div {
+  display:grid;
+  gap:.3rem
+}
+.trust b {
+  color:var(--color-accent);
+  font-size:1.3rem
+}
+.trust span {
+  color:var(--color-muted);
+  font-size:.8rem
+}
+.footer {
+  padding-top:1rem
+}
+.footer__grid>div {
+  display:grid;
+  align-content:start;
+  gap:.65rem
+}
+.footer__grid p,.footer__grid a:not(.logo) {
+  color:var(--color-muted);
+  font-size:.85rem
+}
+.footer__grid>div>b {
+  margin-bottom:.3rem;
+  font-size:.72rem;
+  letter-spacing:.12em
+}

@@ -1,0 +1,23 @@
+/* Uniformise les styles natifs avant d’appliquer le design system. */
+*,*::before,*::after {
+  box-sizing:border-box
+}
+html {
+  scroll-behavior:smooth
+}
+body,h1,h2,h3,p,figure {
+  margin:0
+}
+img {
+  display:block;
+  max-width:100%
+}
+button,input,select,textarea {
+  font:inherit
+}
+button {
+  color:inherit
+}
+
+/*les différences de styles par défaut entre les navigateurs  nlève les marges par défaut de certains éléments et empêche les images de
+ dépasser leur conteneur*/

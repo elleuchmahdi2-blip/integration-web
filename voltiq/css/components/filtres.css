@@ -1,0 +1,229 @@
+/* Styles des filtres/tri et éléments visuels des zones de présentation produit. */
+.kicker,.product-card__category {
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.13em
+}
+.kicker {
+  color:var(--color-accent)
+}
+.hero__lead,.lede {
+  max-width:540px;
+  color:var(--color-muted);
+  font-size:1.13rem
+}
+.hero__actions {
+  display:flex;
+  align-items:center;
+  gap:1.5rem
+}
+.hero__proof {
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.2rem;
+  color:var(--color-muted);
+  font-size:.8rem
+}
+.hero__proof span:first-child {
+  color:var(--color-accent)
+}
+.pulse {
+  display:inline-block;
+  width:8px;
+  height:8px;
+  margin-right:.45rem;
+  border-radius:50%;
+  background:var(--color-accent);
+  box-shadow:0 0 14px var(--color-accent)
+}
+.hero-product {
+  position:relative;
+  padding:1rem;
+  border:1px solid #ffffff18;
+  border-radius:22px;
+  background:linear-gradient(145deg,#282a30,#141518);
+  box-shadow:0 30px 90px #0007;
+  transform:rotate(-3deg)
+}
+.hero-product img {
+  width:100%;
+  aspect-ratio:1.4;
+  object-fit:cover;
+  border-radius:12px;
+  z-index: -1;
+  filter:drop-shadow(0 25px 25px #0009)
+}
+.hero-product picture,
+.detail-visual picture {
+  display:grid;
+  width:100%;
+  place-items:center
+}
+.hero-product__caption {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  color: white;
+  padding:.5rem .7rem
+}
+.hero-product__caption small {
+  display:block;
+  color:#aaa
+}
+.orb {
+  position:absolute;
+  inset:8% 4%;
+  border-radius:50%;
+  background:radial-gradient(circle,#7357cf55,transparent 65%);
+  filter:blur(8px)
+}
+.float-chip {
+  position:absolute;
+  padding:.55rem .8rem;
+  border:1px solid #ffffff22;
+  border-radius:8px;
+  background:#191a1dcc;
+  color: white;
+  backdrop-filter:blur(10px);
+  font-size:.78rem
+}
+.float-chip--one {
+  top:13%;
+  right:-3%
+}
+.float-chip--two {
+  bottom:22%;
+  left:-7%
+}
+.category-strip a {
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+  color:var(--color-muted)
+}
+.category-strip__icon {
+  width:1.35rem;
+  height:1.35rem;
+  color:var(--color-accent)
+}
+.category-strip a b {
+  margin-left:auto;
+  color:var(--color-text)
+}
+.section-head h2 {
+  margin-top:.45rem
+}
+.promo h2 {
+  font-size:clamp(2.5rem,6vw,4.3rem)
+}
+.promo p:not(.kicker) {
+  max-width:350px;
+  margin-block:1rem 1.5rem
+}
+.promo__graphic {
+  position:relative;
+  display:grid;
+  place-items:center;
+  height:260px;
+  border:1px solid #14140f44;
+  border-radius:50%;
+  font-size:10rem;
+  font-weight:900;
+  transform:rotate(-12deg)
+}
+.promo__graphic i {
+  position:absolute;
+  right:0;
+  bottom:10%;
+  font-size:.75rem;
+  font-style:normal
+}
+.filter {
+  min-height:44px;
+  padding:.6rem .9rem;
+  border:1px solid var(--color-border);
+  border-radius:99px;
+  background:transparent;
+  color:var(--color-muted)
+}
+.filter.is-active {
+  border-color:var(--color-accent);
+  background:var(--color-accent);
+  color:var(--color-on-accent)
+}
+.catalog .lede {
+  margin-top:.7rem
+}
+.catalog-tools select,.sort-label {
+  padding:.6rem;
+  border:1px solid var(--color-border);
+  border-radius:6px;
+  background:var(--color-surface);
+  color:var(--color-text)
+}
+.detail-visual {
+  position:relative;
+  display:grid;
+  place-items:center;
+  min-height:400px;
+  padding:2rem;
+  border-radius:var(--radius-card);
+  background:linear-gradient(145deg,#272930,#17181b)
+}
+.detail-visual img {
+  width:95%;
+  aspect-ratio:1.4;
+  object-fit:cover;
+  border-radius:12px
+}
+.detail-visual .badge {
+  position:absolute;
+  top:1rem;
+  left:1rem
+}
+.detail-info h1 {
+  font-size:clamp(3rem,6vw,5rem)
+}
+.rating {
+  margin-block:.5rem 1.2rem;
+  color:var(--color-rating)
+}
+.rating span {
+  color:var(--color-muted);
+  font-size:.85rem
+}
+.detail-lede {
+  margin-block:1rem;
+  color:var(--color-muted);
+  font-size:1.1rem
+}
+.specs {
+  padding:0;
+  list-style:none
+}
+.specs li {
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.75rem 0;
+  border-bottom:1px solid var(--color-border);
+  font-size:.85rem
+}
+.specs li span {
+  color:var(--color-muted)
+}
+.purchase {
+  display:grid;
+  gap:.55rem;
+  margin-top:1.5rem
+}
+.purchase>strong {
+  font-size:2rem
+}
+.purchase>span,.fine {
+  color:var(--color-muted);
+  font-size:.82rem
+}
+.back-link {
+  color:var(--color-muted)
+}
