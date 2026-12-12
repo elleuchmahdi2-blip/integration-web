@@ -338,6 +338,13 @@ filters.forEach((button) => {
   });
 });
 
+// Pré-sélectionne le filtre demandé depuis l'accueil (?categorie=ordinateurs → « ordinateur »).
+const requestedCategory = new URLSearchParams(window.location.search).get('categorie');
+if (requestedCategory) {
+  const singular = requestedCategory.toLowerCase().replace(/s$/, '');
+  filters.find((filter) => filter.dataset.filter === singular)?.click();
+}
+
 // Trie les cartes par prix tout en conservant la structure de grille CSS.
 const sortSelect = document.querySelector('#sort');
 if (sortSelect) {
