@@ -29,6 +29,12 @@
   --color-on-accent:#000000;
   --color-accent-secondary:var(--palette-violet);
   --color-rating:#ffcf5b;
+  /* Fonds derrière les photos produit (cartes et fiche). */
+  --color-media-start:#24262c;
+  --color-media-end:#17181b;
+  --color-media-blue:#17252b;
+  --color-media-purple:#242032;
+  --color-media-detail:#272930;
 }
 [data-theme="light"] {
   color-scheme:light;
@@ -42,4 +48,9 @@
   --color-on-accent:#ffffff;
   --color-accent-secondary:#6745d5;
   --color-rating:#795000;
+  --color-media-start:#ffffff;
+  --color-media-end:#e9e9e4;
+  --color-media-blue:#e1ecef;
+  --color-media-purple:#e9e5f4;
+  --color-media-detail:#ffffff;
 }
