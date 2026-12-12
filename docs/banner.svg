@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="t d">
+  <title id="t">VOLTIQ</title>
+  <desc id="d">VOLTIQ : la tech, sans compromis. Boutique de démonstration en HTML, CSS et JavaScript natifs.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9f31d" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#6745d5" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#101113" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#202125"/>
+      <stop offset="1" stop-color="#18191c"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f6f6f4" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="400" fill="#101113"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <circle cx="1000" cy="200" r="260" fill="url(#glow)"/>
+
+  <!-- Logo -->
+  <g transform="translate(96 92)">
+    <rect width="64" height="64" rx="16" fill="#c9f31d"/>
+    <text x="32" y="45" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="36" font-weight="800" fill="#000">V</text>
+  </g>
+  <text x="96" y="250" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-3" fill="#f6f6f4">VOLTIQ<tspan fill="#c9f31d">.</tspan></text>
+  <text x="100" y="300" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="#9a9ba3">La tech, <tspan fill="#f6f6f4" font-weight="600">sans compromis.</tspan></text>
+  <text x="100" y="345" font-family="Consolas, Menlo, monospace" font-size="18" letter-spacing="2" fill="#c9f31d">HTML5 · CSS3 · JS MODULES · 0 FRAMEWORK</text>
+
+  <!-- Carte produit stylisée -->
+  <g transform="translate(860 70)">
+    <rect width="290" height="260" rx="22" fill="url(#card)" stroke="#303136"/>
+    <rect x="18" y="18" width="254" height="140" rx="14" fill="#101113"/>
+    <!-- Ordinateur portable minimaliste -->
+    <rect x="85" y="48" width="120" height="76" rx="6" fill="none" stroke="#c9f31d" stroke-width="4"/>
+    <path d="M65 132h160l-12 12H77z" fill="#c9f31d"/>
+    <rect x="30" y="30" width="82" height="22" rx="11" fill="#6745d5"/>
+    <text x="71" y="45" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#fff">NOUVEAU</text>
+    <text x="22" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1" fill="#9a9ba3">ORDINATEUR PORTABLE</text>
+    <text x="22" y="218" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f6f6f4">Voltiq Pro 16</text>
+    <text x="22" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#c9f31d">1 899 €</text>
+    <circle cx="248" cy="232" r="18" fill="#c9f31d"/>
+    <path d="M248 224v16M240 232h16" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
